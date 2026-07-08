@@ -1,0 +1,9 @@
+# 生成物（先生ごとのローカル成果物は公開しない）
+output/
+*.docx
+*.pdf
+~$*
+# OS/エディタ
+.DS_Store
+__pycache__/
+*.pyc
